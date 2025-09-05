@@ -1,0 +1,133 @@
+/* RESPONSIVITÉ */
+
+/* BARRE DE NAV */
+@media (max-width: 991.98px) {
+  .custom-navbar {
+    height: 50px;
+    padding: 0 0.5rem;
+  }
+
+  .logo-img {
+    width: 60px;
+    height: 45px;
+  }
+
+  .navbar-title {
+    font-size: 1.2rem;
+    max-width: 60%;
+  }
+
+  .menu-toggle {
+    width: 35px;
+    height: 35px;
+  }
+
+  .menu {
+    top: 50px;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 0;
+    padding: 2rem 1rem;
+    min-width: auto;
+    box-shadow: none;
+    overflow-y: auto;
+  }
+
+  .menu a {
+    font-size: 1.1rem;
+    padding: 1rem;
+    border-radius: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .logo-img {
+    width: 50px;
+    height: 40px;
+  }
+
+  .navbar-title {
+    font-size: 1rem;
+  }
+
+  .menu-toggle {
+    width: 30px;
+    height: 30px;
+  }
+
+  .menu a {
+    font-size: 1rem;
+    padding: 0.8rem;
+  }
+}
+
+.collapse:not(.show) {
+  transition: height 0.4s ease;
+}
+
+/* ACCUEIL */
+@media (max-width: 768px) {
+  .img-overlay {
+    width: 110vw;
+    max-width: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .btn-home {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+
+  .home-btn-wrapper {
+    top: 58%;
+  }
+}
+
+/* A PROPOS */
+@media (max-width: 768px) {
+  .sub-tabs {
+    gap: 5px;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .swiper {
+    width: 95%;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .swiper-slide {
+    width: 80%;
+    height: auto;
+  }
+
+  .swiper-slide img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* FOOTER */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footer-text {
+    margin-left: 0 !important;
+  }
+
+  .social-icons {
+    margin-right: 0 !important;
+  }
+}

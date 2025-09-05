@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Unités d'enseignements - Portfolio</title>
+    <!-- PAGE CSS -->
+    <link rel="stylesheet" href="ue.css" />
+    <!-- LIEN EXTERNE -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="custom-navbar show">
+        <a href="index.html" class="logo-link">
+            <img src="IMAGES/LOGO (2).webp" alt="Logo" class="logo-img" />
+        </a>
+
+        <div class="navbar-title">PORTFOLIO</div>
+
+        <img src="IMAGES/burger-bar.webp" alt="Menu" class="menu-toggle" id="menuToggle" />
+
+        <div class="menu" id="menu">
+            <a href="index.html"><i class="fas fa-home"></i>
+                Accueil</a>
+            <a href="ue.html" class="active"><i class="fas fa-book"></i> Unités d'Enseignements</a>
+            <a
+                href="projets.html"><i
+                    class="fas fa-briefcase"></i> Mes projets</a>
+            <a href="formulaire.html"><i
+                    class="fas fa-envelope"></i> Contact</a>
+        </div>
+    </nav>
+
+    <!-- SECTION HERO UNITÉS -->
+    <section class="ue-hero" id="hero">
+        <div class="ue-overlay">
+            <h1 class="hero-title-full">UNITÉS</h1>
+            <h2 class="hero-title-outline">D’ENSEIGNEMENT</h2>
+            <p>
+                Les UE regroupent des cours et activités au sein d’un diplôme afin de valider des
+                crédits.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION UE AVEC ONGLET -->
+    <section class="ue-section">
+        <div class="tabs-wrapper">
+            <div class="tabs">
+                <button class="tab-button active" onclick="openTab(event, 'UE1')">EXPRIMER</button>
+                <button class="tab-button" onclick="openTab(event, 'UE2')">CONCEVOIR</button>
+                <button class="tab-button" onclick="openTab(event, 'UE3')">COMPRENDRE</button>
+                <button class="tab-button" onclick="openTab(event, 'UE4')">DEVELOPPER</button>
+                <button class="tab-button" onclick="openTab(event, 'UE5')">ENTREPRENDRE</button>
+            </div>
+        </div>
+
+        <!-- Menu déroulant  mobile -->
+        <select class="tab-select" onchange="openTabFromSelect(this)">
+            <option value="UE1">EXPRIMER</option>
+            <option value="UE2">CONCEVOIR</option>
+            <option value="UE3">COMPRENDRE</option>
+            <option value="UE4">DEVELOPPER</option>
+            <option value="UE5">ENTREPRENDRE</option>
+        </select>
+    </section>
+
+    <!-- EXPRIMER -->
+    <div class="tab-content active" id="UE1">
+        <div class="ue-intro">
+            <!-- Graphic design -->
+            <div class="ue-text">
+                <div class="ue-titles">
+                    <h2 class="title-script">Graphic</h2>
+                    <h2 class="title-bold">DESIGN</h2>
+                </div>
+                <ul class="ue-points">
+                    <li>Ces deux projets sont des créations publicitaires réalisées dans le cadre de mes cours. Leur
+                        objectif était de promouvoir des événements ou des initiatives spécifiques en mettant en
+                        pratique des techniques de communication visuelle</li>
+                </ul>
+            </div>
+
+            <div class="ue-images">
+                <div class="image-slider">
+                    <img src="IMAGES/blackpink.webp" class="ue-image" alt="BLACKPINK" onclick="openModal(this)">
+                    <img src="IMAGES/AIXAM.webp" class="ue-image" alt="AIXAM CITY GTO 2018" onclick="openModal(this)">
+                    <button class="arrow left" onclick="changeImage(this, -1)">&#10094;</button>
+                    <button class="arrow right" onclick="changeImage(this, 1)">&#10095;</button>
+                </div>
+            </div>
+
+            <div id="imageModal" class="modal" style="display:none;">
+                <span class="modal-close" onclick="closeImageModal()">&times;</span>
+                <div class="modal-inner">
+                    <img class="modal-content" id="modalImg" alt="">
+                    <div class="modal-caption-overlay" id="modalCaption">Titre ici</div>
+                </div>
+            </div>
+
+            <!-- Visuels promotionnels -->
+            <div class="ue-subsection">
+                <div class="ue-subtitles">
+                    <h3 class="subtitle-script">Visuels</h3>
+                    <h2 class="subtitle-bold">PROMOTIONNELS</h2>
+                </div>
+                <p class="ue-subdescription">
+                    Création de 3 visuels publicitaires pour la promotion de produits de marque,
+                    ainsi qu’une interface de jeu vidéo réalisée en collaboration.
+                </p>
+
+                <div class="ue-gallery">
+                    <div class="gallery-item">
+                        <img src="IMAGES/SABAN KERIANE MONTAGE LUNETTES RAYBAN-1.webp" alt="Image 1"
+                            class="gallery-image">
+                        <div class="image-overlay">RAYBAN : OBSIDIENNE</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="IMAGES/SABAN_KERIANE_WALTER_ALEXIA_UI_JEU_MOBILE.webp" alt="Image 2"
+                            class="gallery-image">
+                        <div class="image-overlay">JEU MOBILE : GAME OF THRONES</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="IMAGES/SABAN KERIANE MONTAGE LUNETTES RAYBAN-2.webp" alt="Image 3"
+                            class="gallery-image">
+                        <div class="image-overlay">RAYBAN SUMMER</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="custom-modal" class="custom-modal">
+                <div class="custom-modal-content">
+                    <button id="custom-modal-close" class="custom-modal-close"
+                        aria-label="Fermer la fenêtre modal">&times;</button>
+                    <img id="custom-modal-img" src="" alt="Image agrandie">
+                    <div id="custom-modal-caption" class="custom-modal-caption"></div>
+                </div>
+            </div>
+
+            <!-- Section logo & Mockups -->
+            <div class="ue-subsection logo-section">
+                <div class="ue-subtitles">
+                    <h3 class="subtitle-script">Identité</h3>
+                    <h2 class="subtitle-bold">VISUELLE</h2>
+                </div>
+                <p class="ue-subdescription">
+                    Dans le cadre du projet SAE 4.Crea.01, j’ai conçu l’identité visuelle complète d’une marque fictive
+                    de cosmétiques nommée Aphrodite. Ce travail comprend la création du logo, dont vous pouvez découvrir
+                    quelques mockups ci-dessus, ainsi que l’élaboration d’une charte graphique complète.
+                </p>
+
+                <div class="logo-gallery">
+                    <img src="IMAGES/14.webp" alt="Logo version 1" class="gallery-img">
+                    <img src="IMAGES/17.webp" alt="Logo version 2" class="gallery-img">
+                    <img src="IMAGES/18.webp" alt="Logo version 3" class="gallery-img">
+                </div>
+
+                <!-- Modale pour mobile -->
+                <div id="imgModal" class="img-modal">
+                    <span class="close-modal">&times;</span>
+                    <img class="modal-content" id="modalImage">
+                </div>
+
+                <div class="ue-link-wrapper">
+                    <a href="https://drive.google.com/file/d/14wByfcYZwWg5jROq2oMkFxglAtbXj0Hd/view?usp=drive_link"
+                        class="ue-link-btn">Découvrir plus</a>
+                </div>
+            </div>
+
+
+        </div>
+
+        <!-- Apprentissage critiques -->
+        <div class="tab-section5">
+            <button class="tab-button" data-target="appr1">Apprentissage critique</button>
+            <div id="appr1" class="apprentissages-critiques tab-content">
+                <h3>Apprentissages critiques</h3>
+                <p>Au cours de ce projet, j’ai appris à :</p>
+                <ul>
+                    <li>AC23.03 | Créer et décliner une identité visuelle (charte graphique)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONCEVOIR -->
+    <div class="tab-content" id="UE2">
+
+        <!-- SAE 4.Crea.01 -->
+        <div class="ue2-tablet-section">
+            <div class="tablet-ui">
+                <div class="tablet-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <input type="text" placeholder="Rechercher..." class="tablet-search" />
+                </div>
+                <div class="tablet-body">
+                    <img src="IMAGES/Balisage éditorial Numérique Brainstorm Présentation.webp" alt="Aperçu projet"
+                        class="tablet-screen-img" />
+                    <a href="https://docs.google.com/spreadsheets/d/1ddvHz4AzJsmAIpcDEjn3qzHtjXD0Up7y/edit?usp=drivesdk&ouid=101445222655376233771&rtpof=true&sd=true"
+                        target="_blank" class="tablet-button">Voir plus</a>
+                </div>
+            </div>
+            <div class="tablet-text">
+                <h3>SAE 4.Crea.01</h3>
+                <h4 class="tablet-subtitle">Créer pour une campagne de communication visuelle </h4>
+                <p>Réalisation collective d’une campagne pour la réouverture de Ravine Chaude, de la conception à la
+                    mise en valeur visuelle ; j’ai conçu le rétroplanning pour organiser efficacement la diffusion.</p>
+            </div>
+        </div>
+
+        <!-- Visuels instagram sae -->
+        <section class="ue2-visuels">
+            <h2>Visuels</h2>
+            <p>Nous avons exploré et créé différents visuels pour le projet.</p>
+            <div class="visuels-gallery">
+                <div class="insta-post">
+                    <div class="insta-header">
+                        <div class="profile-pic"></div>
+                        <span class="username">@ravine chaude</span>
+                    </div>
+                    <img src="IMAGES/Post épinglé .webp" alt="Visuel 1">
+                </div>
+                <div class="insta-post">
+                    <div class="insta-header">
+                        <div class="profile-pic"></div>
+                        <span class="username">@ravine chaude</span>
+                    </div>
+                    <img src="IMAGES/Post épinglé2.webp" alt="Visuel 2">
+                </div>
+            </div>
+        </section>
+
+        <!-- Apprentissage critiques -->
+        <div class="tab-section5">
+            <button class="tab-button" data-target="appr1">Apprentissage critique</button>
+            <div id="appr1" class="apprentissages-critiques tab-content">
+                <h3>Apprentissages critiques</h3>
+                <p>Au cours de ce projet, j’ai appris à :</p>
+                <ul>
+                    <li>AC22.01 | Co-concevoir un produit ou un service (proposition de valeur, fonctionnalités...)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Kakemono & flyer -->
+        <div class="ue2-new-section">
+            <div class="ue2-new-image">
+                <img src="IMAGES/Kakemono Vie professionnelle en Bleu Clobalt Style Simple et Minimaliste Monochrome Professionnel.webp"
+                    alt="Présentation du projet" />
+            </div>
+            <div class="ue2-new-content">
+                <h3 class="ue2-new-title">FORMATIONS</h3>
+                <h4 class="ue2-new-subtitle">SAE 3.02 : Produire des contenus pour une communication plurimédia</h4>
+                <p class="ue2-new-description">
+                    Dans le cadre des Journées Portes Ouvertes de l'IUT de la Guadeloupe, j’ai réalisé deux visuels de
+                    présentation mettant en avant les différentes formations et leurs parcours. Ce projet comprenait la
+                    conception d’un kakemono ainsi qu’un flyer. </p>
+                <a href="https://drive.google.com/file/d/1z4a2NXBrofMIMq3nfWpRlGbjIATNk0me/view?usp=drive_link"
+                    class="ue2-new-button">Voir le projet</a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- COMPRENDRE -->
+    <div class="tab-content" id="UE3">
+        <div class="ue3-container">
+
+            <!-- Movie : the sixt triple eight -->
+            <div class="ue3-text">
+                <h3 class="ue3-subtitle">Movie</h3>
+                <h2 class="ue3-title">THE SIXT TRIPLE EIGHT.</h2>
+                <p class="ue3-description">
+                    Après avoir visionné le film The Sixt Triple Eight en anglais, j’ai réalisé une affiche visant à
+                    promouvoir ce film inspiré d’une histoire vraie.
+                    Mon objectif était de traduire visuellement l’atmosphère et les émotions du film, tout en captant
+                    l’attention du public
+                </p>
+                <a href="https://drive.google.com/file/d/1dag9Em51CyuQg_xcPbmE0R6J9EGyBwrr/view?usp=drive_link"
+                    class="ue3-button">Voir plus</a>
+            </div>
+            <div class="ue3-image-container">
+                <img src="IMAGES/AFFICHE SABAN.webp" alt="Interface animée" class="ue3-image" />
+            </div>
+
+            <!-- vlog de ma journée -->
+            <div class="ue3-vlog-section">
+                <div class="ue3-vlog-title">
+                    <span class="vlog-left">VLOG</span>
+                    <div class="pellicule-css-frame">
+                        <iframe class="vlog-video-css" width="560" height="315"
+                            src="https://www.youtube.com/embed/83MkM0wN_ag" title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <span class="vlog-right">TIME.</span>
+                </div>
+                <p class="ue3-vlog-subtitle">
+                    Voici un vlog que j’ai réalisé dans le cadre d’un examen de compréhension orale.
+                </p>
+            </div>
+
+
+            <!-- SAE 4.Crea.02 : Affiche job dating asfo -->
+            <div class="ue3-artwork-section">
+                <div class="ue3-artwork-wrapper">
+                    <div class="ue3-artwork-left">
+                        <div class="ue3-artwork-frame">
+                            <img src="IMAGES/SABAN Kériane affiche job dating.webp" alt="Affiche film"
+                                class="ue3-artwork-image" onclick="openArtworkModal(this)">
+                            <div class="ue3-artwork-title">JOB DATING</div>
+                        </div>
+                    </div>
+                    <div class="ue3-artwork-text">
+                        <h3 class="ue3-artwork-subtitle">Affiche</h3>
+                        <h2 class="ue3-artwork-title-main">JOB DATING</h2>
+                        <p class="ue3-artwork-description">
+                            Dans le cadre de la SAE 4.Crea.02 | Produire du contenu multimédia,
+                            j’ai réalisé une affiche pour promouvoir un job dating fictif organisé à l’ASFO Guadeloupe.
+                            Destinée à un public international, l’affiche a été conçue en anglais.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div id="artwork-modal" class="artwork-modal">
+                <span class="artwork-modal-close">&times;</span>
+                <img class="artwork-modal-content" id="artwork-modal-img" alt="Affiche agrandie">
+            </div>
+
+            <!-- Apprentissage critiques -->
+            <div class="tab-section5">
+                <button class="tab-button" data-target="appr1">Apprentissage critique</button>
+                <div id="appr1" class="apprentissages-critiques tab-content">
+                    <h3>Apprentissages critiques</h3>
+                    <p>Au cours de ce projet, j’ai appris à :</p>
+                    <ul>
+                        <li>AC23.04 | Imaginer, écrire et scénariser en vue d’une communication multimédia ou
+                            transmédia.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DEVELOPPER -->
+    <div class="tab-content" id="UE4">
+
+        <!-- Site web -->
+        <div class="ue4-header">
+            <h3 class="ue4-subtitle">Codage</h3>
+            <h1 class="ue4-title">SITE WEB</h1>
+            <p class="ue4-description">
+                Dans le cadre de la SAE 3.Crea.03 | Concevoir des visualisations de données pour le web et un support
+                animé,
+                j’ai réalisé une première ébauche d’un portfolio en utilisant Bootstrap et les méthodes apprises en
+                cours.
+            </p>
+        </div>
+
+        <div class="ue4-interface">
+            <div class="mac-window">
+                <div class="mac-header">
+                    <span class="mac-dot red"></span>
+                    <span class="mac-dot yellow"></span>
+                    <span class="mac-dot green"></span>
+                    <div class="mac-address-bar">
+                        <input type="text" value="https://saban.portfolio.dev" readonly>
+                    </div>
+                </div>
+                <div class="mac-content">
+                    <img src="IMAGES/HULUL.webp" alt="Interface du site web">
+                </div>
+            </div>
+            <a href="https://drive.google.com/drive/folders/1g5ZfZ9TykZ3L72J5kgd7Tfa2UDeJ7D3-?usp=drive_link"
+                class="ue4-button">Télécharger le dossier</a>
+        </div>
+
+        <!-- Apprentissage critiques -->
+        <div class="tab-section5">
+            <button class="tab-button" data-target="appr1">Apprentissage critique</button>
+            <div id="appr1" class="apprentissages-critiques tab-content">
+                <h3>Apprentissages critiques</h3>
+                <p>Au cours de ce projet, j’ai appris à :</p>
+                <ul>
+                    <li>AC24.01 | Produire des pages et applications Web responsives.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- ENTREPRENDRE -->
+    <div class="tab-content" id="UE5">
+        <div class="ue5-container">
+
+            <!-- Titre principale & images -->
+            <div class="ue5-header">
+                <p class="ue5-subtitle">Il était une fois ...</p>
+                <h2 class="ue5-title">LA SAE R3.16</h2>
+            </div>
+            <div class="ue5-content">
+                <img src="IMAGES/1.webp" alt="Image gauche" class="ue5-image ue5-image-left">
+                <div class="ue5-text">
+                    <p>Quand nos cœurs s’accordent, nos talents s’unissent et nos capacités se dépassent : voici
+                        notre projet.</p>
+                </div>
+                <img src="IMAGES/2.webp" alt="Image droite" class="ue5-image ue5-image-right">
+            </div>
+
+            <!-- Modal pour agrandir images desktop -->
+            <div id="ue5-modal" class="ue5-modal">
+                <span class="ue5-modal-close">&times;</span>
+                <img class="ue5-modal-content" id="ue5-modal-img" alt="Image agrandie">
+            </div>
+        </div>
+
+        <!-- séparateur avion -->
+        <div class="flight-separator">
+            <svg viewBox="0 0 500 50" preserveAspectRatio="none">
+                <path d="M0,25 Q50,0 100,25 T200,25 T300,25 T400,25 T500,25" stroke="white" stroke-width="2"
+                    stroke-dasharray="5,8" fill="none" />
+            </svg>
+            <div class="plane-icon">✈️</div>
+        </div>
+
+        <!-- Histoire du projet -->
+        <div class="ue5-extra-section">
+            <div class="ue5-extra-text">
+                <h1 class="ue5-extra-title">L'HISTOIRE.</h1>
+                <p>Dans le cadre de la SAE 3.Crea.01 | Intégrer des interfaces utilisateurs au sein d’un système
+                    d’information, ma classe et moi avons travaillé en
+                    étroite collaboration pour nous envoler vers le Québec afin de participer à Interface, l’un des plus
+                    grands événements numériques au monde.
+                    Pour préparer cet événement, nous avons œuvré sur plusieurs fronts :
+                    communication, création de visuels, promotion et coordination générale, afin de présenter un projet
+                    cohérent, attractif et professionnel.</p>
+            </div>
+            <div class="ue5-extra-image">
+                <img src="IMAGES/Design sans titre.webp" alt="Image descriptive">
+            </div>
+        </div>
+
+        <!-- Mon role -->
+        <div class="ue5-info-box">
+            <h3 class="ue5-box-title">MON RÔLE.</h3>
+            <p class="ue5-box-description">
+                En tant que chef de projet, j’étais responsable de piloter, coordonner et motiver l’équipe afin
+                d’assurer la réussite du projet.
+                Malgré de nombreuses difficultés rencontrées, j’ai veillé à ce que chaque tâche soit accomplie
+                efficacement, et je peux dire avec fierté que la mission
+                a été menée à bien, avec un résultat final cohérent et impactant.
+            </p>
+        </div>
+
+        <!-- séparateur avion -->
+        <div class="flight-separator">
+            <svg viewBox="0 0 500 50" preserveAspectRatio="none">
+                <path d="M0,25 Q50,0 100,25 T200,25 T300,25 T400,25 T500,25" stroke="white" stroke-width="2"
+                    stroke-dasharray="5,8" fill="none" />
+            </svg>
+            <div class="plane-icon">✈️</div>
+        </div>
+
+        <!-- Compétences acquises-->
+        <div class="ue5-competences-section">
+            <h2 class="competences-title">COMPÉTENCES ACQUISES.</h2>
+            <p class="competences-description">
+                Au fil de cette expérience, j’ai développé plusieurs compétences clés.
+            </p>
+            <div class="competences-grid">
+                <div class="competence-bubble">Gestion de projet</div>
+                <div class="competence-bubble">Communication</div>
+                <div class="competence-bubble">Travail d’équipe</div>
+                <div class="competence-bubble">Créativité</div>
+            </div>
+        </div>
+
+        <!-- séparateur avion -->
+        <div class="flight-separator">
+            <svg viewBox="0 0 500 50" preserveAspectRatio="none">
+                <path d="M0,25 Q50,0 100,25 T200,25 T300,25 T400,25 T500,25" stroke="white" stroke-width="2"
+                    stroke-dasharray="5,8" fill="none" />
+            </svg>
+            <div class="plane-icon">✈️</div>
+        </div>
+
+        <!-- souvenirs canada & interfaces -->
+        <div class="souvenir-carousel-section">
+            <!-- SECTION CARROUSEL SOUVENIRS -->
+            <section class="souvenir-carousel-section">
+                <h2 class="souvenir-carousel-title">SOUVENIRS</h2>
+                <p class="souvenir-carousel-description">
+                    Voici quelques souvenirs de notre projet, illustrant les moments clés.
+                </p>
+                <div class="carousel-container">
+                    <button class="carousel-btn prev">&#10094;</button>
+                    <div class="carousel-track-wrapper">
+                        <div class="carousel-track">
+                            <div class="carousel-slide"><img src="IMAGES/971a1663-0c8a-498c-bfad-09d7a14ac885.webp"
+                                    alt="Image 1"></div>
+                            <div class="carousel-slide"><img src="IMAGES/IMG_0105.webp" alt="Image 2"></div>
+                            <div class="carousel-slide"><img src="IMAGES/IMG_0107.webp" alt="Image 3"></div>
+                            <div class="carousel-slide"><img src="IMAGES/IMG_0104.webp" alt="Image 4"></div>
+                            <div class="carousel-slide"><img src="IMAGES/IMG_0106.webp" alt="Image 6"></div>
+                            <div class="carousel-slide"><img src="IMAGES/IMG_1081.webp" alt="Image 7"></div>
+                            <div class="carousel-slide"><img src="IMAGES/IMG_0792.webp" alt="Image 8"></div>
+                            <div class="carousel-slide"><img src="IMAGES/IMG_0867.webp" alt="Image 9"></div>
+                        </div>
+                    </div>
+                    <button class="carousel-btn next">&#10095;</button>
+                </div>
+            </section>
+        </div>
+
+        <!-- Apprentissages critiques -->
+        <div class="tab-section5">
+            <button class="tab-button" data-target="appr1">Apprentissage critique</button>
+            <div id="appr1" class="apprentissages-critiques tab-content">
+                <h3>Apprentissages critiques</h3>
+                <p>Au cours de ce projet, j’ai appris à :</p>
+                <ul>
+                    <li>AC25.01 | Gérer un projet avec une méthode d’amélioration continue par exemple une méthode
+                        agile.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+
+            <!-- Flèche gauche  -->
+            <a href="#top" class="back-to-top" aria-label="Retour en haut">
+                <i class="fas fa-arrow-up"></i>
+            </a>
+
+            <!-- Texte centré -->
+            <p class="footer-text text-center mt-4 text-sm">
+                <a href="copyright.html"
+                    class="footer-link">
+                    © 2025 Kériane Saban. Tous droits réservés.
+                </a>
+            </p>
+
+            <!-- Réseaux sociaux à droite -->
+            <div class="social-icons">
+                <a href="https://www.facebook.com/share/1AkLftkZJs/?mibextid=wwXIfr" aria-label="Facebook"
+                    target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/kerianecreates?igsh=MXFxMmNubjhsd2wydQ%3D%3D&utm_source=qr"
+                    aria-label="Instagram" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/k%C3%A9riane-saban-8a141a2ab?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+                    aria-label="LinkedIn" target="_blank">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PAGE JAVASCRIPT -->
+    <script src="ue.js"></script>
+</body>
+
+</html>

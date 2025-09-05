@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact - Portfolio</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <!-- CSS Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="custom-navbar show">
+        <a href="index.html"
+            class="logo-link">
+            <img src="IMAGES/LOGO.webp" alt="Logo" class="logo-img" />
+        </a>
+
+        <div class="navbar-title">PORTFOLIO</div>
+
+        <img src="IMAGES/burger-barU.webp" alt="Menu" class="menu-toggle" id="menuToggle" />
+
+        <div class="menu" id="menu">
+            <a href="index.html"><i
+                    class="fas fa-home"></i> Accueil</a>
+            <a href="ue.html"><i
+                    class="fas fa-book"></i> Unités d'Enseignements</a>
+            <a
+                href="projets.html"><i
+                    class="fas fa-briefcase"></i> Mes projets</a>
+            <a href="formulaire.html" class="active"><i class="fas fa-envelope"></i> Contact</a>
+        </div>
+    </nav>
+
+    <!-- SECTION CONTACT -->
+    <section class="contact-section">
+        <!-- RECTANGLE BLANC -->
+        <div class="contact-container">
+            <h1 class="contact-title">CONTACT</h1>
+            <form action="https://formspree.io/f/mvgrlzvo" method="POST" id="contactForm" novalidate>
+                <!-- Texte d'introduction juste en dessous du titre -->
+                <div class="contact-intro">
+                    <h2>Une question ? Un projet ?</h2>
+                    <p>N'hésitez pas à me contacter via ce formulaire. Je vous répondrai dès que possible.</p>
+                </div>
+
+                <div class="contact-content">
+                    <img src="IMAGES/FEMME.webp" alt="illustration contact" class="contact-image">
+
+                    <!-- FORMULAIRE -->
+                    <div class="contact-form">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="nom">Nom :</label>
+                                <input type="text" id="nom" name="nom" class="form-control" required>
+                                <div class="invalid-feedback">Veuillez entrer votre nom.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="prenom">Prénom :</label>
+                                <input type="text" id="prenom" name="prenom" class="form-control" required>
+                                <div class="invalid-feedback">Veuillez entrer votre prénom.</div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="mail">Mail :</label>
+                            <input type="email" id="mail" name="email" class="form-control" required>
+                            <div class="invalid-feedback">Veuillez entrer une adresse email valide.</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message :</label>
+                            <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+                            <div class="invalid-feedback">Veuillez écrire un message.</div>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            ENVOYER
+                            <img src="IMAGES/envoyer.webp" alt="icone enveloppe" class="icon-envelope">
+                        </button>
+
+                        <!-- Alertes -->
+                        <div class="alert alert-success alert-dismissible d-none mt-3" role="alert" id="successAlert">
+                            Merci ! Votre message a été envoyé avec succès.
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"
+                                aria-label="Fermer"></button>
+                        </div>
+
+                        <div class="alert alert-danger alert-dismissible d-none mt-3" role="alert" id="errorAlert">
+                            Désolé ! Un problème est survenu lors de l'envoi de votre message. Veuillez réessayer.
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"
+                                aria-label="Fermer"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact complémentaire -->
+                <div class="contact-info">
+                    <p class="info-text">Pour plus d'informations :</p>
+                    <div class="info-row">
+                        <div class="email-block">
+                            <div class="icon-circle">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <a href="mailto:sabankeriane42@gmail.com" class="email-link">sabankeriane42@gmail.com</a>
+                        </div>
+                        <div class="social-block">
+                            <a href="https://www.facebook.com/share/1AkLftkZJs/?mibextid=wwXIfr" target="_blank"
+                                aria-label="Facebook" class="social-icon">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.instagram.com/kerianecreates?igsh=MXFxMmNubjhsd2wydQ%3D%3D&utm_source=qr"
+                                target="_blank" aria-label="Instagram" class="social-icon">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/k%C3%A9riane-saban-8a141a2ab" target="_blank"
+                                aria-label="LinkedIn" class="social-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">
+                <a href="copyright.html"
+                    target="_blank" class="footer-link">
+                    © 2025 Kériane Saban. Tous droits réservés.
+                </a>
+            </p>
+        </div>
+    </footer>
+
+
+
+    <!-- PAGE JAVASCRIPT -->
+    <!-- JS Bootstrap (avec Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="contact.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mentions & Confidentialité</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-in {
+      animation: fadeIn 0.4s ease-in-out;
+    }
+
+    /* Footer lien */
+    .footer-text,
+    .footer-text:link,
+    .footer-text:visited,
+    .footer-text:hover,
+    .footer-text:active,
+    .footer-text:focus {
+      color: #9ca3af !important;
+      text-decoration: none !important;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    .footer-text:hover {
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+  <!-- Header -->
+  <header class="flex items-center justify-between p-4 shadow-md bg-white sticky top-0 z-10">
+    <a href="index.html"
+      class="text-gray-700 hover:text-black text-2xl">
+      <i class="fas fa-arrow-left"></i>
+    </a>
+    <h1 class="text-lg font-semibold text-center flex-1">Mentions & Confidentialité</h1>
+    <a href="formulaire.html"
+      class="bg-blue-600 text-white px-4 py-2 rounded-full shadow hover:bg-blue-700 transition-colors duration-300">
+      Contact
+    </a>
+  </header>
+
+  <!-- Navigation onglets -->
+  <nav class="flex justify-center mt-6 space-x-6">
+    <button id="tab-confidentialite"
+      class="tab-btn border-b-2 border-blue-600 text-blue-600 font-semibold pb-2 transition-colors duration-300">
+      Politique de Confidentialité
+    </button>
+    <button id="tab-mentions"
+      class="tab-btn border-b-2 border-transparent text-gray-600 hover:text-blue-600 pb-2 transition-colors duration-300">
+      Mentions Légales
+    </button>
+  </nav>
+
+  <!-- Contenu principal -->
+  <main class="flex-1 container mx-auto px-4 py-8 max-w-3xl">
+
+    <!-- Politique de Confidentialité -->
+    <section id="content-confidentialite" class="tab-content animate-fade-in">
+      <div class="bg-white p-8 rounded-2xl shadow-lg">
+        <h2 class="text-3xl font-bold text-center mb-6">Politique de Confidentialité</h2>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Dernière mise à jour : 29/08/2025<br>
+          La présente politique de confidentialité a pour objectif d’informer les utilisateurs du site PORTFOLIO KERIANE
+          SABAN sur la manière dont leurs données personnelles sont collectées, utilisées et protégées.
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">1. Données collectées</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Dans le cadre de l’utilisation du Site, les données suivantes peuvent être collectées :
+        <ul class="list-disc ml-6 mt-2">
+          <li>Nom</li>
+          <li>Prénom</li>
+          <li>Adresse e-mail</li>
+        </ul>
+        Ces informations sont recueillies uniquement via le formulaire de contact ou d’inscription disponible sur le
+        Site.
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">2. Finalité de la collecte</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Les données personnelles collectées sont utilisées exclusivement pour :
+        <ul class="list-disc ml-6 mt-2">
+          <li>Répondre à vos demandes de contact</li>
+          <li>Échanger à propos de mes projets ou de mes services</li>
+          <li>Tenir informé(e) l’utilisateur des actualités du portfolio (le cas échéant)</li>
+        </ul>
+        Aucune de vos données ne sera vendue, cédée ou utilisée à des fins commerciales.
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">3. Base légale</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Le traitement de vos données personnelles repose sur :
+        <ul class="list-disc ml-6 mt-2">
+          <li>Votre consentement lorsque vous soumettez vos informations via un formulaire.</li>
+          <li>Mon intérêt légitime à répondre à vos demandes et à améliorer mon portfolio.</li>
+        </ul>
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">4. Conservation des données</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Les données collectées sont conservées uniquement le temps nécessaire pour répondre à votre demande, et au
+          maximum 12 mois après notre dernier échange, sauf obligation légale contraire.
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">5. Partage des données</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Vos données ne seront jamais partagées avec des tiers sans votre consentement explicite, sauf en cas
+          d’obligation légale.
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">6. Sécurité des données</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Je mets en place toutes les mesures techniques et organisationnelles nécessaires pour protéger vos données
+          personnelles contre tout accès, utilisation, modification ou divulgation non autorisés.
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">7. Vos droits</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants :
+        <ul class="list-disc ml-6 mt-2">
+          <li>Droit d’accès : connaître les données collectées sur vous.</li>
+          <li>Droit de rectification : corriger vos informations personnelles.</li>
+          <li>Droit de suppression : demander l’effacement de vos données.</li>
+          <li>Droit d’opposition : refuser le traitement de vos données.</li>
+          <li>Droit à la portabilité : recevoir vos données dans un format structuré.</li>
+        </ul>
+        Pour exercer vos droits, vous pouvez m’écrire à : <strong>sabankeriane42@gmail.com</strong>
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">8. Contact</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Pour toute question concernant cette politique de confidentialité ou vos données personnelles, vous pouvez me
+          contacter à :<br>
+          SABAN Kériane<br>
+          sabankeriane42@gmail.com<br>
+        </p>
+
+        <div class="flex justify-center mt-6">
+          <a href="https://drive.google.com/file/d/16Q4nkxIMY9mxZOU2sWoFP64ijULFZZkr/view?usp=drive_link" download
+            class="bg-blue-600 text-white px-5 py-3 rounded-full shadow hover:bg-blue-700 transition-colors duration-300 flex items-center space-x-2">
+            <i class="fas fa-file-download"></i>
+            <span>Télécharger en PDF</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mentions Légales -->
+    <section id="content-mentions" class="tab-content hidden animate-fade-in">
+      <div class="bg-white p-8 rounded-2xl shadow-lg">
+        <h2 class="text-3xl font-bold text-center mb-6">Mentions Légales</h2>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Dernière mise à jour : 29/08/2025<br>
+          Conformément aux dispositions des articles 6-III et 19 de la loi n°2004-575 du 21 juin 2004 pour la Confiance
+          dans l'Économie Numérique (LCEN), il est précisé aux utilisateurs du site PORTFOLIO KERIANE SABAN l'identité
+          des différents intervenants dans le cadre de sa réalisation et de son suivi.
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">1. Éditeur du site</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Le site PORTFOLIO KERIANE SABAN est édité par :<br>
+          Nom et prénom : Kériane SABAN<br>
+          Adresse : LES ABYMES, Guadeloupe<br>
+          E-mail : sabankeriane42@gmail.com<br>
+          Statut : Site personnel non commercial
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">2. Hébergeur</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Le site est hébergé par :<br>
+          Nom de l’hébergeur : GITHUB<br>
+          Adresse : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br>
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">3. Propriété intellectuelle</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          L’ensemble des contenus présents sur le site (textes, projets, images, etc.) sont la propriété exclusive de
+          Kériane SABAN, sauf mention contraire.<br>
+          Images et logos utilisés :<br>
+          • Certaines images proviennent de Canva Pro et sont utilisées conformément à leurs conditions
+          d’utilisation.<br>
+          • Certains logos, notamment ceux des applications de la suite Adobe et Canva, proviennent de <a
+            href="https://iconscout.com/fr/free-3d-icon-pack/design-soft_208469-" target="_blank"
+            class="text-blue-600 hover:underline">Iconscout</a> et sont utilisés sous la Digital License, qui autorise
+          leur usage gratuit dans des projets numériques.<br>
+          • Les logos sont des marques déposées appartenant à leurs titulaires respectifs (Adobe Inc., Canva Inc.). Leur
+          présence sur le site a uniquement une finalité illustrative et n’implique aucune affiliation ou
+          sponsoring.<br>
+          • Adobe, Canva et les autres titulaires des marques conservent tous les droits sur leurs logos respectifs.<br>
+          Si vous êtes titulaire des droits d'une image ou d'un logo utilisé sur ce site et souhaitez sa suppression,
+          veuillez m'écrire à sabankeriane42@gmail.com.
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">4. Données personnelles</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Le site collecte les informations suivantes via le formulaire de contact :<br>
+          • Nom<br>
+          • Prénom<br>
+          • Adresse e-mail<br>
+          Ces données sont utilisées uniquement pour répondre aux demandes des utilisateurs et ne sont en aucun cas
+          cédées à des tiers.<br>
+          Pour plus d’informations, veuillez consulter notre <a href="#" id="link-to-confidentialite"
+            class="text-blue-600 hover:underline">Politique de Confidentialité</a>.
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">5. Limitation de responsabilité</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          L’éditeur ne pourra être tenu responsable des dommages directs ou indirects causés au matériel de
+          l’utilisateur lors de l’accès au site, ni des conséquences liées à l’utilisation des informations présentes
+          sur le site.
+        </p>
+        <hr class="my-4">
+
+        <h3 class="font-semibold mt-4">6. Droit applicable</h3>
+        <p class="text-gray-700 text-justify leading-relaxed">
+          Tout litige en relation avec l’utilisation du site est soumis au droit français.<br>
+          En cas de litige, et à défaut de résolution amiable, les tribunaux compétents seront saisis.
+        </p>
+
+        <div class="flex justify-center mt-6">
+          <a href="https://drive.google.com/file/d/1HEHFu9e8WLhbwmg6JYr1geueuIuQZPXH/view?usp=sharing" download
+            class="bg-blue-600 text-white px-5 py-3 rounded-full shadow hover:bg-blue-700 transition-colors duration-300 flex items-center space-x-2">
+            <i class="fas fa-file-download"></i>
+            <span>Télécharger en PDF</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-6 mt-auto">
+    <div class="flex justify-center space-x-6">
+      <a href="https://www.facebook.com/share/1AkLftkZJs/?mibextid=wwXIfr" target="_blank"
+        class="hover:text-blue-500 text-2xl">
+        <i class="fab fa-facebook"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/k%C3%A9riane-saban-8a141a2ab?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+        target="_blank" class="hover:text-blue-400 text-2xl">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="https://www.instagram.com/keriane_saban.mmi?igsh=MXFxMmNubjhsd2wydQ%3D%3D&utm_source=qr" target="_blank"
+        class="hover:text-pink-400 text-2xl">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+    <p class="text-center mt-4 text-sm footer-text">© 2025 Kériane SABAN. Tous droits réservés.</p>
+  </footer>
+
+  <!-- Script pour gérer les onglets -->
+  <script>
+    const tabConfidentialite = document.getElementById("tab-confidentialite");
+    const tabMentions = document.getElementById("tab-mentions");
+    const contentConfidentialite = document.getElementById("content-confidentialite");
+    const contentMentions = document.getElementById("content-mentions");
+    const linkToConfidentialite = document.getElementById("link-to-confidentialite");
+
+    function switchTab(activeTab, inactiveTab, showContent, hideContent) {
+      activeTab.classList.add("border-blue-600", "text-blue-600");
+      activeTab.classList.remove("border-transparent", "text-gray-600");
+
+      inactiveTab.classList.remove("border-blue-600", "text-blue-600");
+      inactiveTab.classList.add("border-transparent", "text-gray-600");
+
+      hideContent.classList.add("hidden");
+      showContent.classList.remove("hidden");
+      showContent.classList.add("animate-fade-in");
+    }
+
+    tabConfidentialite.addEventListener("click", () => {
+      switchTab(tabConfidentialite, tabMentions, contentConfidentialite, contentMentions);
+    });
+
+    tabMentions.addEventListener("click", () => {
+      switchTab(tabMentions, tabConfidentialite, contentMentions, contentConfidentialite);
+    });
+
+    linkToConfidentialite.addEventListener("click", (e) => {
+      e.preventDefault();
+      switchTab(tabConfidentialite, tabMentions, contentConfidentialite, contentMentions);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+
+</body>
+
+</html>

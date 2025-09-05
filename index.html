@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KÉRIANE - Portfolio</title>
+
+  <!-- Font Awesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- TYPOGRAPHIE POPPINS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;900&display=swap" rel="stylesheet">
+
+  <!-- BOOTSTRAP CSS pour la grille et les composants -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome supplémentaire (peut être supprimé si doublon) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Swiper CSS pour le carousel -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- CSS personnel -->
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+
+<body>
+
+  <!-- ANIMATION DE DÉPART -->
+  <div class="intro">
+    <div class="logo-container">
+      <h1 class="logo">
+        <span>K</span><span>E</span><span>R</span><span>I</span><span>A</span><span>N</span><span>E</span>
+      </h1>
+      <div class="light-overlay"></div> <!-- Effet de lumière -->
+      <div class="swipe-up">
+        <span class="arrow">▲</span>
+        <span class="text">Swipez pour passer</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- BARRE DE NAVIGATION -->
+  <nav class="custom-navbar">
+    <!-- Logo cliquable -->
+    <a href="#" class="logo-link">
+      <img src="IMAGES/LOGOG.webp" alt="Logo" class="logo-img" />
+    </a>
+
+    <div class="navbar-title">PORTFOLIO</div> <!-- Titre de la navbar -->
+
+    <!-- Menu burger pour mobile -->
+    <img src="IMAGES/burger-bar.webp" alt="Menu" class="menu-toggle" id="menuToggle" />
+
+    <!-- Liens du menu -->
+    <div class="menu" id="menu">
+      <a href="index.html" class="active"><i class="fas fa-home"></i> Accueil</a>
+      <a href="ue.html"><i class="fas fa-book"></i> Unités d'Enseignements</a>
+      <a href="projets.html"><i class="fas fa-briefcase"></i> Mes projets</a>
+      <a href="formulaire.html"><i class="fas fa-envelope"></i> Contact</a>
+    </div>
+  </nav>
+
+  <!-- SECTION D’ACCUEIL -->
+  <section id="top"
+    class="home d-flex flex-column justify-content-center align-items-center position-relative text-center">
+
+    <!-- Texte de bienvenue -->
+    <h1 class="welcome-text">BIENVENUE</h1>
+    <p class="welcome-subtext">Dans le journal d'une infographiste en herbe</p>
+
+    <!-- Flèche pour scroller vers la section suivante -->
+    <a href="#section-apropos" class="scroll-down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+
+  </section>
+
+  <!-- SECTION A PROPOS -->
+  <section id="section-apropos" class="section-apropos">
+    <div class="apropos-content">
+
+      <!-- Image de présentation -->
+      <div class="apropos-image">
+        <img src="IMAGES/KEY12.webp" alt="À propos">
+      </div>
+
+      <!-- Texte de présentation personnelle -->
+      <div class="apropos-texte">
+        <h2>À PROPOS</h2>
+        <h3 class="qui-suis-je">
+          <span class="qui">Qui</span> <span class="suis-je">suis-je ?</span>
+        </h3>
+        <p>
+          Étudiante à l'université des Antilles, je prépare un
+          Bachelor Universitaire de Technologie en Métiers du
+          Multimédia et de l'Internet à l'IUT de Saint-Claude.
+          J'ai l'ambition de devenir Chef de Projet, alors si vous souhaitez
+          découvrir ma personnalité et mes réalisations, entrez dans mon univers.
+        </p>
+
+        <!-- Animation des qualités personnelles -->
+        <div class="qualities-container">
+          <div class="quality">Rigoureuse</div>
+          <div class="quality">Créative</div>
+          <div class="quality">Autonome</div>
+          <div class="quality">Curieuse</div>
+        </div>
+
+        <!-- Bouton pour ouvrir le CV -->
+        <a href="#" class="cv-button" id="open-cv">MON CV</a>
+
+        <!-- MODALE CV -->
+        <div class="modal" id="modal-cv">
+          <div class="modal-content">
+            <button class="close-button" id="close-cv">&times;</button>
+            <iframe src="DOCUMENTS/CV SABAN KERIANE.pdf" frameborder="0" class="cv-preview"></iframe>
+            <a href="https://drive.google.com/file/d/1QEczFcoWf0IHjU7rgJnxLHwIUHIbGZvA/view?usp=sharing" download
+              class="download-button">Fenêtre externe</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Séparateur graphique -->
+    <div class="separator"></div>
+
+    <!-- Onglets Education / Logiciels -->
+    <div class="tabs">
+      <button class="tab-button" data-tab="education">EDUCATION</button>
+      <button class="tab-button active" data-tab="logiciels">LOGICIELS</button>
+    </div>
+
+    <!-- Contenu onglet Logiciels -->
+    <div class="tab-content" id="logiciels">
+
+      <!-- Sous-onglets logiciels -->
+      <div class="sub-tabs">
+        <button class="sub-tab-button active" data-subtab="ia">IA</button>
+        <button class="sub-tab-button" data-subtab="video">Montage</button>
+        <button class="sub-tab-button" data-subtab="infographie">Infographie</button>
+      </div>
+
+      <!-- Logiciels IA -->
+      <div class="sub-tab-content" id="ia">
+        <div class="software-card">
+          <img src="IMAGES/CHATGPT.webp" alt="Logo IA 1" />
+          <h5>Chat GPT</h5>
+          <p>70%</p>
+        </div>
+        <div class="software-card">
+          <img src="IMAGES/LEONARDO-AI.webp" alt="Logo IA 2" />
+          <h5>Leonardo AI</h5>
+          <p>45%</p>
+        </div>
+        <div class="software-card">
+          <img src="IMAGES/RUNWAY.webp" alt="Logo IA 3" />
+          <h5>Runway</h5>
+          <p>35%</p>
+        </div>
+      </div>
+
+      <!-- Logiciels Montage vidéo -->
+      <div class="sub-tab-content" id="video" style="display:none;">
+        <div class="software-card">
+          <img src="IMAGES/capcut-transparent-icon-free-png.webp.webp" alt="Logo Vidéo 1" />
+          <h5>CapCut</h5>
+          <p>60%</p>
+        </div>
+        <div class="software-card">
+          <img src="IMAGES/adobe-premier.webp" alt="Logo Vidéo 2" />
+          <h5>Première Pro</h5>
+          <p>40%</p>
+        </div>
+        <div class="software-card">
+          <img src="IMAGES/AFTER EFFECT.webp" alt="Logo Vidéo 3" />
+          <h5>After Effects</h5>
+          <p>35%</p>
+        </div>
+      </div>
+
+      <!-- Logiciels Infographie -->
+      <div class="sub-tab-content" id="infographie" style="display:none;">
+        <div class="software-card">
+          <img src="IMAGES/canva.webp" alt="Logo Infographie 1" />
+          <h5>Canva</h5>
+          <p>85%</p>
+        </div>
+        <div class="software-card">
+          <img src="IMAGES/adobe-photoshop.webp" alt="Logo Infographie 2" />
+          <h5>Photoshop</h5>
+          <p>45%</p>
+        </div>
+        <div class="software-card">
+          <img src="IMAGES/adobe-illustrator.webp" alt="Logo Infographie 3" />
+          <h5>Illustrator</h5>
+          <p>45%</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Contenu onglet Education -->
+    <div class="tab-content" id="education" style="display:none;">
+      <div class="education-cards">
+        <div class="education-card">
+          <h4>IUT de la <br> Guadeloupe</h4>
+          <p class="lieu">Saint-Claude, Guadeloupe</p>
+          <p class="diplome">BUT MMI</p>
+          <p class="date">2023-2026</p>
+        </div>
+
+        <div class="education-card">
+          <h4>Lycée Hyacinthe Bastaraud</h4>
+          <p class="lieu">Grand-Bourg, Marie-Galante</p>
+          <p class="diplome">Bac Général - Spé HGGSP & HLP</p>
+          <p class="date">2020 - 2023</p>
+        </div>
+
+        <div class="education-card">
+          <h4>Collège Nelson <br> Mandela</h4>
+          <p class="lieu">Capesterre, Marie-Galante</p>
+          <p class="diplome">Brevet des collèges</p>
+          <p class="date">2016 - 2020</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION CARROUSEL DES PROJETS -->
+  <section class="section-carousel">
+    <h1>ENTREPRISES</h1>
+    <p>J’ai regroupé une sélection de projets et réalisations <br>
+      issus de mes expériences en entreprise, qui démontrent <br>
+      mes compétences. </p>
+
+    <!-- Swiper Carousel -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="IMAGES/1ERE VERSION NEWSLETTER.webp" alt="Film 1"></div>
+        <div class="swiper-slide"><img src="IMAGES/Affiche Promotion Voyage BARB.webp" alt="Film 2"></div>
+        <div class="swiper-slide"><img src="IMAGES/DEPLIANT-PARTIE-1-JPO-IUT-DE-LA-GUADELOUPE.webp" alt="Film 3"></div>
+        <div class="swiper-slide"><img src="IMAGES/AFFICHE PNG.webp" alt="Film 4"></div>
+        <div class="swiper-slide"><img src="IMAGES/MERCI.webp" alt="Film 5"></div>
+      </div>
+
+      <!-- Navigation du carousel -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+
+      <!-- Flèche retour en haut -->
+      <a href="#top" class="back-to-top" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+      </a>
+
+      <!-- Texte centré avec lien vers politique de confidentialité -->
+      <p class="footer-text text-center mt-4 text-sm">
+        <a href="copyright.html"
+          class="footer-link">
+          © 2025 Kériane Saban. Tous droits réservés.
+        </a>
+      </p>
+
+      <!-- Réseaux sociaux -->
+      <div class="social-icons">
+        <a href="https://www.facebook.com/share/1AkLftkZJs/?mibextid=wwXIfr" aria-label="Facebook" target="_blank">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/kerianecreates?igsh=MXFxMmNubjhsd2wydQ%3D%3D&utm_source=qr"
+          aria-label="Instagram" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/k%C3%A9riane-saban-8a141a2ab?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+          aria-label="LinkedIn" target="_blank">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- JS Swiper pour le carousel -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- JS Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS personnel -->
+  <script src="index.js"></script>
+</body>
+
+</html>
